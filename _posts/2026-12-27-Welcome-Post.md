@@ -2,11 +2,11 @@
 layout: post
 title: "Welcome!"
 date: 2026-12-27
-image:
-  lqip: /assets/img/welcome.png
+image: /assets/img/welcome.png
+lqip: /assets/img/welcome.png
 ---
 
-![Welcome](/assets/img/welcome.png)
+
 
 
 This is the post to kick us off. We're about a week away from 2027, and I'm trying some new things this year. In addition to turning 40 in March, it will also be my 20th wedding anniversary. I'm ready to cross some things off my list.  
