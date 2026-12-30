@@ -2,6 +2,8 @@
 layout: post
 title: "Welcome!"
 date: 2026-12-27
+image:
+  lqip: /assets/img/welcome.png
 ---
 
 ![Welcome](/assets/img/welcome.png)
